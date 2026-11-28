@@ -13,3 +13,11 @@
   image: /siteart/work/ka-bridge-digital/logo-thumbnail-white.png
   bg: "rgba(155, 0, 71, 0.6)"
   light: false
+
+- title: United Parcel Service
+  subtitle: Brand identity concept
+  url: /work/united-parcel-service.html
+  icon: fa-laptop-code
+  image: /siteart/work/united-parcel-service/logo-thumbnail-white.png
+  bg: "rgba(155, 0, 71, 0.6)"
+  light: false
